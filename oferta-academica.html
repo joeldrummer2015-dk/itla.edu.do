@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oferta Académica – ITLA</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    :root { --itla-blue: #003087; --itla-orange: #e8630a; }
+    .navbar-itla { background-color: var(--itla-blue); }
+    .navbar-itla .nav-link { color: rgba(255,255,255,.8) !important; transition: color .2s; }
+    .navbar-itla .nav-link:hover, .navbar-itla .nav-link.active { color: #fff !important; }
+    .navbar-itla .dropdown-menu { border: none; box-shadow: 0 .5rem 1rem rgba(0,0,0,.15); }
+    .btn-itla { background-color: var(--itla-orange); color: #fff; border: none; }
+    .btn-itla:hover { background-color: #c5530a; color: #fff; }
+    .text-itla { color: var(--itla-orange) !important; }
+    .bg-itla-blue { background-color: var(--itla-blue) !important; }
+    .section-badge { display: inline-block; background-color: var(--itla-orange); color: #fff;
+      font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+      padding: .28rem .8rem; border-radius: 3px; margin-bottom: .75rem; }
+    .card-hover { transition: transform .22s, box-shadow .22s; }
+    .card-hover:hover { transform: translateY(-5px); box-shadow: 0 1rem 2rem rgba(0,0,0,.14) !important; }
+   
+    .hero-section { position: relative; min-height: 420px; display: flex; align-items: center; overflow: hidden; }
+    .hero-section .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.25); }
+    .hero-section .hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(0,48,135,.9), rgba(0,48,135,.6)); }
+    .hero-section .container { position: relative; z-index: 2; }
+    
+    .program-card { border-left: 4px solid var(--itla-blue) !important; }
+    .program-card:hover { border-left-color: var(--itla-orange) !important; }
+
+    .nav-pills .nav-link { color: #555; }
+    .nav-pills .nav-link.active { background-color: var(--itla-blue); }
+  </style>
+</head>
+<body>
+
+ 
+  <nav class="navbar navbar-expand-lg navbar-itla sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://itla.edu.do/wp-content/uploads/2021/06/logo-itla-blanco.png"
+             alt="ITLA" height="44"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="fw-bold fs-4 text-white d-none">IT<span style="color:#e8630a">LA</span></span>
+      </a>
+      <button class="navbar-toggler border-secondary" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Institución</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="quienes-somos.html">Quiénes Somos</a></li>
+              <li><a class="dropdown-item" href="historia.html">Historia</a></li>
+              <li><a class="dropdown-item" href="rectoria.html">Rectoría</a></li>
+              <li><a class="dropdown-item" href="calidad-gestion.html">Calidad de Gestión</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="oferta-academica.html">Oferta Académica</a></li>
+          <li class="nav-item"><a class="nav-link" href="cafe-digital.html">Café Digital</a></li>
+          <li class="nav-item"><a class="nav-link" href="gestion-docente.html">Gestión Docente</a></li>
+          <li class="nav-item"><a class="nav-link" href="transparencia.html">Transparencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+        <a href="#programas" class="btn btn-itla ms-lg-3 px-4 fw-semibold">Inscríbete</a>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <section class="hero-section">
+    <!-- TODO: Reemplazar con foto de laboratorio o clases del ITLA -->
+    <img src="patron tecnologico.jpg" class="hero-bg" alt="Oferta Académica ITLA">
+    <div class="hero-overlay"></div>
+    <div class="container py-5">
+      <nav aria-label="breadcrumb" class="mb-3">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+          <li class="breadcrumb-item text-white active">Oferta Académica</li>
+        </ol>
+      </nav>
+      <h1 class="display-4 fw-bold text-white">Oferta Académica</h1>
+      <p class="lead text-white-50 col-lg-7">16 carreras de Técnico Superior en las áreas tecnológicas más demandadas del mercado laboral dominicano e internacional.</p>
+      
+
+      <div class="d-flex flex-wrap gap-3 mt-4">
+        <span class="badge bg-white text-dark fs-6 px-3 py-2">
+          <i class="bi bi-mortarboard me-1" style="color:var(--itla-orange)"></i>16 Carreras
+        </span>
+        <span class="badge bg-white text-dark fs-6 px-3 py-2">
+          <i class="bi bi-clock me-1" style="color:var(--itla-orange)"></i>2 a 2.4 años
+        </span>
+        <span class="badge bg-white text-dark fs-6 px-3 py-2">
+          <i class="bi bi-building me-1" style="color:var(--itla-orange)"></i>12+ Sedes
+        </span>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <section id="programas" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge">Carreras Disponibles</span>
+        <h2 class="fw-bold display-6 mt-1">Todas Nuestras Carreras</h2>
+        <p class="text-muted col-lg-6 mx-auto">Programas prácticos y actualizados, diseñados para insertarte en el mercado laboral tecnológico.</p>
+      </div>
+
+    
+      <div class="table-responsive rounded-3 shadow-sm border">
+        <table class="table table-hover align-middle mb-0">
+          <thead style="background-color:var(--itla-blue);color:#fff;">
+            <tr>
+              <th class="py-3 px-4">#</th>
+              <th class="py-3">Carrera</th>
+              <th class="py-3">Área</th>
+              <th class="py-3">Duración</th>
+              <th class="py-3">Créditos</th>
+              <th class="py-3">Modalidad</th>
+              <th class="py-3">Sede</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="px-4 text-muted small">01</td>
+              <td><span class="fw-semibold">Desarrollo de Software</span></td>
+              <td><span class="badge text-bg-primary">Software</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">150</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">02</td>
+              <td><span class="fw-semibold">Inteligencia Artificial</span> <span class="badge bg-warning text-dark ms-1 small">Nuevo</span></td>
+              <td><span class="badge text-bg-primary">Software</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">105</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">03</td>
+              <td><span class="fw-semibold">Ciberseguridad</span> <span class="badge bg-warning text-dark ms-1 small">Nuevo</span></td>
+              <td><span class="badge bg-danger">Seguridad</span></td>
+              <td><small class="text-muted">2 años</small></td>
+              <td><small class="text-muted">114</small></td>
+              <td><span class="badge bg-warning-subtle text-warning">Semipresencial</span></td>
+              <td><small class="text-muted">Sto. Domingo Norte</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">04</td>
+              <td><span class="fw-semibold">Seguridad Informática</span></td>
+              <td><span class="badge bg-danger">Seguridad</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">122</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">05</td>
+              <td><span class="fw-semibold">Redes de Información</span></td>
+              <td><span class="badge text-bg-info">Redes</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">141</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">06</td>
+              <td><span class="fw-semibold">Telecomunicaciones</span> <span class="badge bg-warning text-dark ms-1 small">Nuevo</span></td>
+              <td><span class="badge text-bg-info">Redes</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">128</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">07</td>
+              <td><span class="fw-semibold">Mecatrónica</span></td>
+              <td><span class="badge text-bg-secondary">Ingeniería</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">181</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">08</td>
+              <td><span class="fw-semibold">Manufactura Automatizada</span></td>
+              <td><span class="badge text-bg-secondary">Ingeniería</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">163</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">09</td>
+              <td><span class="fw-semibold">Manufactura de Dispositivos Médicos</span></td>
+              <td><span class="badge text-bg-secondary">Ingeniería</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">154</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">10</td>
+              <td><span class="fw-semibold">Diseño Industrial</span></td>
+              <td><span class="badge text-bg-secondary">Ingeniería</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">162</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">11</td>
+              <td><span class="fw-semibold">Multimedia</span></td>
+              <td><span class="badge text-bg-primary">Diseño Digital</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">151</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">12</td>
+              <td><span class="fw-semibold">Simulaciones Interactivas y Videojuegos</span> <span class="badge bg-warning text-dark ms-1 small">Nuevo</span></td>
+              <td><span class="badge text-bg-primary">Diseño Digital</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">105</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">13</td>
+              <td><span class="fw-semibold">Sonido</span></td>
+              <td><span class="badge text-bg-primary">Diseño Digital</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">146</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">14</td>
+              <td><span class="fw-semibold">Analítica y Ciencia de los Datos</span></td>
+              <td><span class="badge text-bg-primary">Software</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">105</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">15</td>
+              <td><span class="fw-semibold">Informática Forense</span></td>
+              <td><span class="badge bg-danger">Seguridad</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">116</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+            <tr>
+              <td class="px-4 text-muted small">16</td>
+              <td><span class="fw-semibold">Energías Renovables</span></td>
+              <td><span class="badge bg-success">Sostenibilidad</span></td>
+              <td><small class="text-muted">2 años 4 meses</small></td>
+              <td><small class="text-muted">129</small></td>
+              <td><span class="badge bg-success-subtle text-success">Presencial</span></td>
+              <td><small class="text-muted">La Caleta</small></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-badge">Nuevas Carreras 2024</span>
+        <h2 class="fw-bold display-6 mt-1">Programas de Vanguardia</h2>
+        <p class="text-muted col-lg-6 mx-auto">Las carreras más nuevas del ITLA, diseñadas para las tecnologías que dominan el futuro.</p>
+      </div>
+      <div class="row g-4">
+
+      
+        <div class="col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 card-hover overflow-hidden">
+       
+            <img src="inteligencia artificial.jpg" class="card-img-top"
+                 style="height:180px;object-fit:cover;" alt="Inteligencia Artificial">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Nuevo 2024</span>
+              <h6 class="fw-bold">Inteligencia Artificial</h6>
+              <p class="text-muted small mb-2">Machine learning, automatización y modelos de IA aplicada.</p>
+              <div class="small text-muted"><i class="bi bi-clock me-1"></i>2 años 4 meses · 105 créditos</div>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 card-hover overflow-hidden">
+            <!-- TODO: Reemplazar con imagen del programa de Ciberseguridad -->
+            <img src="cyber carrera.png" class="card-img-top"
+                 style="height:180px;object-fit:cover;" alt="Ciberseguridad">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Nuevo 2024</span>
+              <h6 class="fw-bold">Ciberseguridad</h6>
+              <p class="text-muted small mb-2">Protección de sistemas, análisis de amenazas y respuesta a incidentes.</p>
+              <div class="small text-muted"><i class="bi bi-clock me-1"></i>2 años · 114 créditos · Semipresencial</div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 card-hover overflow-hidden">
+       
+            <img src="telecomunicaciones.jpg" class="card-img-top"
+                 style="height:180px;object-fit:cover;" alt="Telecomunicaciones">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Nuevo 2024</span>
+              <h6 class="fw-bold">Telecomunicaciones</h6>
+              <p class="text-muted small mb-2">Redes móviles, fibra óptica, 5G y comunicaciones inalámbricas.</p>
+              <div class="small text-muted"><i class="bi bi-clock me-1"></i>2 años 4 meses · 128 créditos</div>
+            </div>
+          </div>
+        </div>
+
+       
+        <div class="col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm h-100 card-hover overflow-hidden">
+            
+            <img src="videojuego.jpg" class="card-img-top"
+                 style="height:180px;object-fit:cover;" alt="Videojuegos">
+            <div class="card-body">
+              <span class="badge bg-warning text-dark mb-2">Nuevo 2024</span>
+              <h6 class="fw-bold">Simulaciones Interactivas y Videojuegos</h6>
+              <p class="text-muted small mb-2">Diseño de videojuegos, simulaciones 3D y realidad virtual/aumentada.</p>
+              <div class="small text-muted"><i class="bi bi-clock me-1"></i>2 años 4 meses · 105 créditos</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-5 align-items-start">
+        <div class="col-lg-5">
+          <span class="section-badge">Proceso de Admisión</span>
+          <h2 class="fw-bold display-6 mb-3">¿Cómo inscribirse?</h2>
+          <p class="text-muted mb-4">
+            Conoce los requisitos y pasos para unirte a la comunidad ITLA. El proceso es sencillo y
+            puede iniciarse en línea o visitando cualquiera de nuestras sedes a nivel nacional.
+          </p>
+          <a href="contacto.html" class="btn btn-itla px-4">Contáctanos para Más Info</a>
+        </div>
+        <div class="col-lg-7">
+          <div class="accordion" id="acordeonAdmision">
+
+            <div class="accordion-item border mb-2 rounded-3 overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button fw-semibold" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#req1">
+                  <i class="bi bi-file-text me-2" style="color:var(--itla-orange)"></i>Requisitos Generales
+                </button>
+              </h2>
+              <div id="req1" class="accordion-collapse collapse show">
+                <div class="accordion-body">
+                  <ul class="list-unstyled mb-0 small text-muted">
+                    <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color:var(--itla-orange)"></i>Copia del Acta de Nacimiento</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color:var(--itla-orange)"></i>Cédula de Identidad y Electoral (o pasaporte para extranjeros)</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color:var(--itla-orange)"></i>Diploma de Bachiller certificado por el MINERD</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color:var(--itla-orange)"></i>Calificaciones de cuarto año de bachillerato</li>
+                    <li class="mb-2"><i class="bi bi-check-circle-fill me-2" style="color:var(--itla-orange)"></i>2 fotos 2×2 de frente en fondo blanco</li>
+                    <li class="mb-0"><i class="bi bi-check-circle-fill me-2" style="color:var(--itla-orange)"></i>Completar el formulario de solicitud de admisión</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border mb-2 rounded-3 overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#req2">
+                  <i class="bi bi-calendar-check me-2" style="color:var(--itla-orange)"></i>Períodos Académicos
+                </button>
+              </h2>
+              <div id="req2" class="accordion-collapse collapse">
+                <div class="accordion-body text-muted small">
+                  El ITLA ofrece tres períodos académicos al año: <strong>enero-abril</strong>,
+                  <strong>mayo-agosto</strong> y <strong>septiembre-diciembre</strong>. Las fechas específicas
+                  de inscripción se publican en el portal oficial y en las redes sociales de la institución.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border mb-2 rounded-3 overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#req3">
+                  <i class="bi bi-currency-dollar me-2" style="color:var(--itla-orange)"></i>Costo y Becas
+                </button>
+              </h2>
+              <div id="req3" class="accordion-collapse collapse">
+                <div class="accordion-body text-muted small">
+                  El ITLA es una institución pública del Estado dominicano. Los costos de matrícula son
+                  accesibles. Además, existen programas de becas y financiamiento estudiantil disponibles
+                  a través del IDEICE y otras instituciones gubernamentales. Consulta en tu sede más cercana.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border rounded-3 overflow-hidden">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#req4">
+                  <i class="bi bi-geo-alt me-2" style="color:var(--itla-orange)"></i>¿Dónde Inscribirme?
+                </button>
+              </h2>
+              <div id="req4" class="accordion-collapse collapse">
+                <div class="accordion-body text-muted small">
+                  Puedes inscribirte en cualquiera de nuestras <strong>12+ sedes</strong> a nivel nacional,
+                  en horario de lunes a viernes de 8:00 a.m. a 4:00 p.m. También puedes comunicarte al
+                  <strong>(809)-738-4852</strong> o escribirnos a <strong>institucional@itla.edu.do</strong>.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+ 
+  <section class="py-5 bg-itla-blue text-white text-center">
+    <div class="container col-lg-7">
+      <h2 class="fw-bold display-6 mb-3">¿Ya decidiste tu carrera?</h2>
+      <p class="lead text-white-50 mb-4">No esperes más. El primer paso para transformar tu futuro es inscribirte en el ITLA hoy.</p>
+      <a href="contacto.html" class="btn btn-itla btn-lg px-5 me-2 mb-2">Contáctanos</a>
+      <a href="https://itla.edu.do" class="btn btn-outline-light btn-lg px-5 mb-2" target="_blank">Portal Oficial</a>
+    </div>
+  </section>
+
+
+
+  <footer class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4">
+          <img src="https://itla.edu.do/wp-content/uploads/2021/06/logo-itla-blanco.png"
+               alt="ITLA" height="44" class="mb-3"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="fw-bold fs-4 text-white d-none">IT<span style="color:#e8630a">LA</span></span>
+          <p class="text-secondary small mt-2">Instituto Tecnológico de Las Américas. Excelencia en educación tecnológica desde el año 2000.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="https://www.facebook.com/itlard" class="text-secondary fs-5" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.youtube.com/@ITLARD" class="text-secondary fs-5" target="_blank"><i class="bi bi-youtube"></i></a>
+            <a href="https://twitter.com/itlard" class="text-secondary fs-5" target="_blank"><i class="bi bi-twitter-x"></i></a>
+            <a href="https://www.instagram.com/itlard" class="text-secondary fs-5" target="_blank"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="fw-bold text-uppercase text-secondary small mb-3">Institución</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="quienes-somos.html" class="text-secondary text-decoration-none">Quiénes Somos</a></li>
+            <li class="mb-2"><a href="historia.html" class="text-secondary text-decoration-none">Historia</a></li>
+            <li class="mb-2"><a href="rectoria.html" class="text-secondary text-decoration-none">Rectoría</a></li>
+            <li class="mb-2"><a href="calidad-gestion.html" class="text-secondary text-decoration-none">Calidad de Gestión</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <h6 class="fw-bold text-uppercase text-secondary small mb-3">Servicios</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="oferta-academica.html" class="text-secondary text-decoration-none">Oferta Académica</a></li>
+            <li class="mb-2"><a href="cafe-digital.html" class="text-secondary text-decoration-none">Café Digital</a></li>
+            <li class="mb-2"><a href="gestion-docente.html" class="text-secondary text-decoration-none">Gestión Docente</a></li>
+            <li class="mb-2"><a href="transparencia.html" class="text-secondary text-decoration-none">Transparencia</a></li>
+            <li class="mb-2"><a href="contacto.html" class="text-secondary text-decoration-none">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="fw-bold text-uppercase text-secondary small mb-3">Contacto</h6>
+          <ul class="list-unstyled small text-secondary">
+            <li class="mb-2"><i class="bi bi-geo-alt-fill me-2" style="color:#e8630a"></i>Autopista Las Américas, Km. 27, La Caleta, Boca Chica</li>
+            <li class="mb-2"><i class="bi bi-telephone-fill me-2" style="color:#e8630a"></i>(809)-738-4852 · (809)-793-2557</li>
+            <li class="mb-2"><i class="bi bi-envelope-fill me-2" style="color:#e8630a"></i>institucional@itla.edu.do</li>
+            <li class="mb-2"><i class="bi bi-clock-fill me-2" style="color:#e8630a"></i>Lun–Vie, 8:00 a.m. – 4:00 p.m.</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center text-secondary small mb-0">&copy; 2025 ITLA – Instituto Tecnológico de Las Américas. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
